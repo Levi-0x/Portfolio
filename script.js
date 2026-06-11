@@ -22,7 +22,7 @@ const textBox = document.querySelector(".heroText");
 console.log(textBox);
 
 const text =
-  "Aspiring software engineer passionate about building web applications, solving problems, and continuously improving my craft.";
+  "Aspiring software engineer passionate about building web applications, solving problems, and improving my craft.";
 let i = 0;
 
  function Typewriter  () {

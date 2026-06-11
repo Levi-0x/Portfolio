@@ -141,7 +141,7 @@ nav{
     width: 50%;
     font-size: var(--s4);
     line-height: var(--s2);
-    height: 6rem;
+    height: 8rem;
 }
 #hero button{
     color: var(--bg);
